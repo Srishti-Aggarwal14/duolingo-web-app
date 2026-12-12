@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Local SQLite database (auto-created & seeded on startup)
+backend/*.db
+backend/*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.*.local

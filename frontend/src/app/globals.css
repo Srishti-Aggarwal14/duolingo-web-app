@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-[#4B4B4B] antialiased selection:bg-[#D7FFB8] selection:text-[#46A302];
+  }
+
+  .dark body {
+    @apply bg-[#131F24] text-[#F1F7F9];
+  }
+}
+
+/* Signature 3D Duolingo tactile button utility */
+.duo-btn {
+  @apply font-extrabold uppercase tracking-wider rounded-2xl border-2 border-b-4 transition-all duration-100 select-none cursor-pointer active:border-b-2 active:translate-y-[2px] disabled:opacity-50 disabled:cursor-not-allowed disabled:active:translate-y-0 disabled:active:border-b-4;
+}
+
+.duo-btn-green {
+  @apply duo-btn bg-[#58CC02] border-[#46A302] text-white hover:bg-[#61E002];
+}
+
+.duo-btn-blue {
+  @apply duo-btn bg-[#1CB0F6] border-[#1899D6] text-white hover:bg-[#2EC0FF];
+}
+
+.duo-btn-red {
+  @apply duo-btn bg-[#FF4B4B] border-[#EA2B2B] text-white hover:bg-[#FF5F5F];
+}
+
+.duo-btn-gold {
+  @apply duo-btn bg-[#FFC800] border-[#E5A400] text-[#4B4B4B] hover:bg-[#FFD426];
+}
+
+.duo-btn-outline {
+  @apply duo-btn bg-white border-[#E5E5E5] text-[#4B4B4B] hover:bg-[#F7F7F7] dark:bg-[#1B2B33] dark:border-[#37464F] dark:text-white dark:hover:bg-[#233640];
+}
